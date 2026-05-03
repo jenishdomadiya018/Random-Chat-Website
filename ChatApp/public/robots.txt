@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /chat
+Disallow: /profile
+Disallow: /dashboard
+Allow: /
+Allow: /login
+Allow: /register
+
+Sitemap: /sitemap.xml
